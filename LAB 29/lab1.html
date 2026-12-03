@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <!-- 1 -->
+    <section class="p-2">
+        <h1 class="text-2xl">1. Create a button that changes color and slightly scales up on hover. (A) </h1> <br>
+
+        <button
+            class="bg-indigo-500 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-red-500 h-10 w-30 rounded-xl ms-20">
+            Hover Me
+        </button>
+    </section>
+    <br><br>
+
+    <!-- 2 -->
+    <section class="p-2">
+        <h1 class="text-2xl">2. Make a hidden text fade in when card is hovered. (A) </h1> <br>
+
+        <div class="border-1 border-red m-5 w-100 h-30  text-center ">
+            <p class="text-3xl">Tailwind</p>
+
+            <p class="opacity-0 hover:opacity-100 text-3xl text-red-500 transition duration-500 ">Opacity-Magic</p>
+        </div>
+    </section>
+    <br><br>
+
+    <!-- 3 -->
+    <section class="p-5">
+        <h1 class="text-2xl">3. Create an image that zooms in slowly on hover. (A) </h1> <br>
+
+        <div class="overflow-hidden">
+
+            <img src="./Crimson Dragon Above the Lone Warrior.png" alt="" srcset="" class="h-80 w-150 hover:scale-125 transition duration-1000">
+        </div>
+    </section>
+    <br><br>
+
+    <!--  -->
+    <section class="p-5">
+        <h1 class="text-2xl">5. Create a notification badge with a pulsing glow. (B) </h1> <br>
+
+        <div class="relative">
+            <button class="bg-indigo-500 rounded-2xl h-10 w-30">
+                notification
+            </button>
+            <!-- <div class="absolute -top-2 -right-2 flex"> -->
+            <span class="relative flex size-3 -top-10 -right-29">
+                <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky-400 opacity-75"></span>
+                <span class="relative inline-flex size-3 rounded-full bg-sky-500"></span>
+            </span>
+        </div>
+        </div>
+    </section>
+
+
+    <section class="p-5">
+        <h1 class="text-2xl">6. Build a CSS-only spinner using Tailwind. (C)  </h1> <br>
+
+        <div class="animate-spin w-30 h-30 rounded-full border-t-transparent border-6 border-red-500"></div>
+    </section>
+
+</body>
+
+</html>
