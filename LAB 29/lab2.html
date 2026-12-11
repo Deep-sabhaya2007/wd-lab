@@ -8,43 +8,55 @@
 </head>
 
 <body>
-    <div>
-        <h1>Making a Table</h1>
-    </div>
+    <form action="">
+        <fieldset>
+            <legend> Student Form</legend>
 
-    <table border="1" cellpadding="3" height="300" width="300"  cellspacing="3">
-        <th>
-            Roll no
-        </th>
-        <th>Name
+            <table cellpadding="8">
+                <tr>
+                    <td>
+                        <label for="name">Enter your name:</label>
+                        <input type="text" placeholder="First name">
+                        <input type="text" placeholder="Middel name">
+                        <input type="text" placeholder="Last  name">
+                    </td>
+                </tr>
+                <br>
+                <tr>
+                    <td>
+                        <label for="birthday date">Birthday</label>
+                        <input type="date">
+                    </td>
+                    <td>
+                        <label for="Gender">Gender:</label>
+                    
+                    
+                        <input type="radio" name="Gender" value="male">Male
+                        <input type="radio" name="Gender" value="female">Female
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Mobile">Mobile: </label>
+                        <input type="tel">
+                    </td>
+                    <td>
+                        <label for="E-mail">E-mail: </label>
+                        <input type="email">
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <input type="submit" value="submit">
+                    </td>
+                    <td align="center">
+                        <input type="reset" value="cancel">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
 
-        </th>
-        <tr>
-            <td>
-                1.
-            </td>
-            <td>
-                Deep
-            </td>
-        </tr>
-        <tr>
-            <td>
-                2.
-            </td>
-            <td>
-                Parth
-            </td>
-        </tr>
-        <tr>
-            <td>
-                3.
-            </td>
-            <td>
-                Aniket
-            </td>
-        </tr>
-    </table>
-
+    </form>
 </body>
 
 </html>
